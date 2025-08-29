@@ -1,0 +1,43 @@
+#cabecalho { text-align: center;
+    background-color:rgb(255, 0, 0);
+    text-shadow: 2px 2px black;
+    color: whitesmoke;
+    height: 71px;
+    margin: 10px;
+}
+* {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 500px;
+  position: relative;
+  margin: auto;
+  
+  
+}
+
+body {
+    background-color: rgb(190, 247, 228);
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#fundo_carrossel {
+    background-color: blue;
+    margin-left: 700px;
+    margin-right: 700px;
+    padding: 1%;
+}
+
+
+.text p{
+  color: #ffffff;
+  margin-top: 15px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  background-color: black;
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}

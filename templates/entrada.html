@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href=" {{ url_for('static', filename='entrada.css') }}" media="screen" />
+    <title>Site Peixes Chineses</title>
+    <script>
+        document.addEventListener( 'DOMContentLoaded', function () {
+          new Splide( '#image-carousel' ).mount();
+        } );
+    </script>
+</head>
+<body>
+
+    <div id="cabecalho">
+        <h1>Peixes MUITOS peixes</h1>
+    </div>
+    
+    <div id="fundo_carrossel">
+     <!-- Slideshow container -->
+    <div class="slideshow-container">
+
+    <!-- Full-width images with number and caption text -->
+    <div class="mySlides fade">
+      <div class="numbertext">1 / 6</div>
+
+        <img src="https://roxyaquarium.com.au/app/uploads/2024/03/mandarin-fish.jpg" style="width:100%;">
+      </a>
+      <div class="text"><p>Peixe Mandarim</p></div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext">2 / 6</div>
+
+        <img src="https://pataamar.com.br/blog/wp-content/uploads/2022/11/Peixe-Dourado-pata-amar-patamar-Recanto-PataAmar-hospital-veterinario-plantao-24-horas-cascavel.jpg" style="width:100%">
+
+      <div class="text"><p>Peixin Dourado</p></div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext">3 / 6</div>
+      <div class="peixe-koi-conteudo" data-url="{{ url_for('api_peixe_koi') }}">
+          <img src="https://images.unsplash.com/photo-1570889365430-f15943cff474?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" style="width:100%;">
+      </div>
+      <div class="text"><p>Peixe Koi</p></div>
+  </div>
+  
+  <div id="conteudo-dinamico"></div>
+
+    <div class="mySlides fade">
+      <div class="numbertext">4 / 6 </div>
+      <a href="{{ url_for('sobre') }}"> 
+          <img src="https://vegazeta.com.br/wp-content/uploads/2020/01/veraki-1024x576.jpg" style="width:100%">
+      </a>
+      <div class="text"><p>Doende horrendo</p></div>
+  </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">5 / 6</div>
+
+        <img src="https://cdn0.peritoanimal.com.br/pt/posts/6/4/4/bagre_chines_silurus_asotus_25446_6_600.webp" style="width:100%">
+        <div class="text"><p>Bagre-chinês</p></div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext">6 / 6</div>
+        <img src="https://cdn0.peritoanimal.com.br/pt/posts/6/4/4/peixe_tigre_siames_datnioides_pulcher_25446_8_600.webp" style="width:100%">
+
+        <div class="text"><p>Peixe-tigre-siamês</p></div>
+    </div>
+  
+    <!-- Next and previous buttons -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <br>
+  
+    <!-- The dots/circles -->
+    <div id="div_pontos" style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+    </div> 
+    </div>
+
+    <script src="static/script.js"></script>
+
+</body>
+</html>
